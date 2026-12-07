@@ -132,22 +132,3 @@ These rankings are combined to provide more meaningful results.
 
 ---
 
-## 📚 References & Resources
-
-- [BeautifulSoup Documentation](https://www.crummy.com/software/BeautifulSoup/bs3/documentation.html)
-- [StackOverflow: Extract Protocol & Host from URL](https://stackoverflow.com/questions/9626535/get-protocol-host-name-from-url)
-- [StackOverflow: Absolute Path Resolution](https://stackoverflow.com/questions/476511/resolving-a-relative-url-path-to-its-absolute-path)
-- [StackOverflow: Rename Key in Dictionary](https://stackoverflow.com/questions/4406501/change-the-name-of-a-key-in-dictionary)
-
----
-
-## 👨‍💻 Author
-
-**Hari Vilas Panjwani**  
-Feel free to reach out via GitHub for collaborations or suggestions!
-
----
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
