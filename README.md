@@ -54,7 +54,7 @@ Text-Search-Engine/
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/harivilasp/Text-Search-Engine.git
+git clone https://github.com/Hrishib80/Text-Search-Engine.git
 cd Text-Search-Engine
 ```
 
